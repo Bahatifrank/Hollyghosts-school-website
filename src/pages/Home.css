@@ -1,0 +1,22 @@
+.home-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.hero {
+  background: #4f46e5;
+  color: white;
+  padding: 80px 20px;
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+.cta-btn {
+  background: #facc15;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}

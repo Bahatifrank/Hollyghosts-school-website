@@ -1,0 +1,349 @@
+/* =======================
+   Global Reset & Fonts
+======================= */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@500&display=swap');
+
+body, html, #root, .App {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  background-color: #f0ca7f;
+  background-size: cover;
+}
+
+/* =======================
+   Navbar
+======================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(90deg, #004080, #0096c7); /* dark blue → teal */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 2.5rem; /* Increased heading size */
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between image and text */
+  background: linear-gradient(90deg, #fcbf49, #f77f00); /* gold → orange */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.logo-icon {
+  width: 45px;
+  height: 45px;
+}
+
+/* Nav Links */
+.nav-links {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+
+  background: linear-gradient(90deg, #fcbf49, #f77f00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.nav-btn:hover {
+  background: linear-gradient(90deg, #ffdd00, #ff7f11);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 6px #d9f009, 0 0 12px #8ee808;
+  transform: scale(1.05);
+}
+
+/* =======================
+   Sidebar
+======================= */
+/*.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  height: 100%;
+  width: 250px;
+  background: #003366;
+  color: white;
+  padding: 20px;
+  transition: left 0.3s ease-in-out;
+  z-index: 1000;
+}*/
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar-title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid #0055aa;
+}
+
+.sidebar nav a:hover {
+  background: #0055aa;
+}
+
+/* =======================
+   Buttons
+======================= */
+.menu-btn,
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.menu-btn { font-size: 24px; }
+.close-btn { font-size: 28px; float: right; }
+
+/* =======================
+   Sections
+======================= */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section:nth-child(even) {
+  background: #f4f4f4;
+}
+
+.apply-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #004080;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.apply-btn:hover {
+  background: #0066cc;
+}
+
+/* =======================
+   Contact Form
+======================= */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #004080;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #0066cc;
+}
+
+/* =======================
+   Footer
+======================= */
+.footer {
+  background: rgb(19, 1, 76);
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: large;
+  padding: 20px;
+}
+
+.footer-column {
+  width: 30%;
+  min-width: 200px;
+  margin: 10px 0;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin: 8px 0;
+}
+
+.footer-column ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+/* =======================
+   Responsive
+======================= */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 2.2rem; /* Smaller on mobile */
+  }
+}
+/* Header / Navbar */
+.navbar {
+  background: #003366; /* dark blue */
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  position: relative;
+}
+
+/* Unique inner box for logo */
+.logo-box {
+  background: #ffffff; /* white inner box */
+  padding: 10px 20px;
+  border-radius: 30px; /* rounded curved box */
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+}
+
+/* Logo text + icon */
+.logo {
+  font-family: "BlackChancery", cursive, serif; /* your special font */
+  font-size: 20px;
+  color: #003366;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  color: #ffcc00;
+}
+/* Highlights */
+.highlights {
+  padding: 60px 20px;
+  background: #f3f4f6;
+  text-align: center;
+}
+
+.highlights h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #1e293b;
+}
+
+.highlight-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.highlight-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  flex: 1;
+  max-width: 300px;
+}
+
+/* Academics Preview */
+.academics-preview {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Events Preview */
+.events-preview {
+  padding: 60px 20px;
+  background: #eef2ff;
+  text-align: center;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9fafb;
+  font-style: italic;
+}
+
+.testimonials blockquote {
+  font-size: 1.2rem;
+  color: #374151;
+  margin-bottom: 15px;
+}
+
+/* Final CTA */
+.cta-final {
+  padding: 60px 20px;
+  text-align: center;
+  background: #4f46e5;
+  color: white;
+}
